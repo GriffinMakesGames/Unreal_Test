@@ -1,0 +1,23 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/glenn32/GitHub/Unreal_Test/Lecture06_Exercise/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"C:/Users/glenn32/GitHub/Unreal_Test/Lecture06_Exercise/Content/EMesh_Type.uasset",
+				"C:/Users/glenn32/GitHub/Unreal_Test/Lecture06_Exercise/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/0/5X/9KWVKF6C36DJ85FCB85YTK.uasset",
+				"C:/Users/glenn32/GitHub/Unreal_Test/Lecture06_Exercise/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/8/5I/X9JRFMF1MIYKUL0SI2ZFZG.uasset",
+				"C:/Users/glenn32/GitHub/Unreal_Test/Lecture06_Exercise/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/0/53/1DH9ZD3FHD4U4QSZF47CAD.uasset",
+				"C:/Users/glenn32/GitHub/Unreal_Test/Lecture06_Exercise/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/0/KO/EX1EYLLO6F9JTH18DV8TNU.uasset",
+				"C:/Users/glenn32/GitHub/Unreal_Test/Lecture06_Exercise/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/8/A3/RZ91DKFUSMW2QEMWWNGHXK.uasset",
+				"C:/Users/glenn32/GitHub/Unreal_Test/Lecture06_Exercise/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/8/ED/FYI34G5N5JR1666VBVYN5W.uasset",
+				"C:/Users/glenn32/GitHub/Unreal_Test/Lecture06_Exercise/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/0/01/FHATQZCFBLZRF2B61Z661G.uasset",
+				"C:/Users/glenn32/GitHub/Unreal_Test/Lecture06_Exercise/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/4/OX/3464OO4K92HV1HCEU4LTBS.uasset",
+				"C:/Users/glenn32/GitHub/Unreal_Test/Lecture06_Exercise/Content/ThirdPerson/Maps/ThirdPersonMap.umap",
+				"C:/Users/glenn32/GitHub/Unreal_Test/Lecture06_Exercise/Content/BP_Enum.uasset"
+			]
+		}
+	]
+}
